@@ -1,0 +1,20 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Projects_Cours_20.Event._4__News_Publisher_Subscriber_Example.Subscriber
+{
+    public partial class Subscriber1 : Form
+    {
+        public Subscriber1()
+        {
+            InitializeComponent();
+        }
+    }
+}

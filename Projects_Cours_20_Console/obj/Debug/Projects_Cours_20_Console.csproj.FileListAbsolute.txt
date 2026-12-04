@@ -1,0 +1,8 @@
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\bin\Debug\Projects_Cours_20_Console.exe.config
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\bin\Debug\Projects_Cours_20_Console.exe
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\bin\Debug\Projects_Cours_20_Console.pdb
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\obj\Debug\Projects_Cours_20_Console.csproj.AssemblyReference.cache
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\obj\Debug\Projects_Cours_20_Console.csproj.CoreCompileInputs.cache
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\obj\Debug\Projects_Cours_20_Console.exe
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\obj\Debug\Projects_Cours_20_Console.pdb
+C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20_Console\obj\Debug\Projects_Cours_20_Console.exe.config
