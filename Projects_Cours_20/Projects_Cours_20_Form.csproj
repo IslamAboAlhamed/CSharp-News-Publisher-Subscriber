@@ -46,12 +46,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Event\[4] News Publisher Subscriber Example\NewsArticle.cs" />
+    <Compile Include="Event\[4] News Publisher Subscriber Example\NewsPublisher\clsNewsPublisher.cs" />
     <Compile Include="Event\[4] News Publisher Subscriber Example\NewsPublisher\NewsPublisher.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Event\[4] News Publisher Subscriber Example\NewsPublisher\NewsPublisher.Designer.cs">
       <DependentUpon>NewsPublisher.cs</DependentUpon>
     </Compile>
+    <Compile Include="Event\[4] News Publisher Subscriber Example\Subscriber\clsSubscriber.cs" />
     <Compile Include="Event\[4] News Publisher Subscriber Example\Subscriber\Subscriber1.cs">
       <SubType>Form</SubType>
     </Compile>

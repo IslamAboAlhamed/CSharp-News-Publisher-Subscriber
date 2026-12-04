@@ -1,35 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\",
+  "WorkspaceRootPath": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{79715843-5A26-450D-9E60-20978F1EC57F}|..\\Projects_Cours_20_Console\\Projects_Cours_20_Console.csproj|c:\\users\\hp zbook g3\\source\\repos\\projects_cours_20_console\\events\\[4] news publisher subscriber example\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{79715843-5A26-450D-9E60-20978F1EC57F}|..\\Projects_Cours_20_Console\\Projects_Cours_20_Console.csproj|c:\\users\\hp zbook g3\\source\\repos\\projects_cours_20_console\\events\\[4] news publisher subscriber example\\newssubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\subscriber\\subscriber1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\subscriber\\subscriber1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\subscriber\\subscriber2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|c:\\users\\new world\\source\\repos\\projects_cours_20\\event\\[4] news publisher subscriber example\\subscriber\\subscriber2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\subscriber\\subscriber2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\subscriber\\subscriber2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\subscriber\\subscriber2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{79715843-5A26-450D-9E60-20978F1EC57F}|..\\Projects_Cours_20_Console\\Projects_Cours_20_Console.csproj|c:\\users\\hp zbook g3\\source\\repos\\projects_cours_20_console\\events\\[4] news publisher subscriber example\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|c:\\users\\new world\\source\\repos\\projects_cours_20\\event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newspublisher\\newspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newsarticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\subscriber\\subscriber1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\subscriber\\subscriber1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\subscriber\\subscriber1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\subscriber\\subscriber1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\event\\[4] news publisher subscriber example\\subscriber\\clssubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\subscriber\\clssubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|c:\\users\\new world\\source\\repos\\projects_cours_20\\event\\[4] news publisher subscriber example\\newspublisher\\clsnewspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:event\\[4] news publisher subscriber example\\newspublisher\\clsnewspublisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B97D904A-49FA-4D01-B32E-B167AF33391C}|Projects_Cours_20_Form.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -39,7 +50,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -51,97 +62,130 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "NewsPublisher.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.Designer.cs",
-              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.Designer.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.Designer.cs",
-              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.Designer.cs",
-              "ViewState": "AgIAALgAAAAAAAAAAAD4v8QAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T22:06:28.487Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "NewsPublisher.cs",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
-              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
-              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
-              "ViewState": "AgIAAAUAAAAAAAAAAAApwBcAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T22:06:16.84Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Subscriber2.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs",
-              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs [Design]",
-              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T16:28:15.192Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Subscriber1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
-              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs [Design]",
-              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-17T16:19:56.684Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "NewsPublisher.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
-              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs [Design]",
-              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T22:41:58.831Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "NewsSubscriber.cs",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsSubscriber.cs",
-              "RelativeDocumentMoniker": "..\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsSubscriber.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsSubscriber.cs",
-              "RelativeToolTip": "..\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsSubscriber.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T22:33:52.563Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "NewsPublisher.cs",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsPublisher.cs",
-              "RelativeDocumentMoniker": "..\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsPublisher.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsPublisher.cs",
-              "RelativeToolTip": "..\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsPublisher.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Title": "Subscriber2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs [Design]*",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs [Design]*",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T22:33:22.069Z",
+              "WhenOpened": "2026-12-04T19:02:29.984Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsNewsPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\clsNewsPublisher.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\clsNewsPublisher.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\clsNewsPublisher.cs",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\clsNewsPublisher.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwBYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T18:56:19.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Subscriber1.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCwAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:02:22.556Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "NewsArticle.cs",
-              "DocumentMoniker": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
-              "RelativeDocumentMoniker": "..\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
-              "ToolTip": "C:\\Users\\Hp Zbook G3\\source\\repos\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
-              "RelativeToolTip": "..\\Projects_Cours_20_Console\\Events\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Title": "clsSubscriber.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\clsSubscriber.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\clsSubscriber.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\clsSubscriber.cs",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\clsSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-16T22:32:48.374Z"
+              "WhenOpened": "2026-12-04T14:55:52.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Subscriber2.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs*",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber2.cs*",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T16:02:08.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Subscriber1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs [Design]",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\Subscriber\\Subscriber1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:05:18.186Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NewsArticle.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T14:46:02.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NewsPublisher.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:35:43.492Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NewsPublisher.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
+              "RelativeDocumentMoniker": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs [Design]",
+              "RelativeToolTip": "Event\\[4] News Publisher Subscriber Example\\NewsPublisher\\NewsPublisher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-16T22:41:58.831Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\New World\\source\\repos\\Projects_Cours_20\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:35:38.652Z",
+              "EditorCaption": ""
             }
           ]
         }

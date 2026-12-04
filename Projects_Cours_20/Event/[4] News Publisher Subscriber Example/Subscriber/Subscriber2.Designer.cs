@@ -59,9 +59,9 @@
             this.label1.ForeColor = System.Drawing.Color.White;
             this.label1.Location = new System.Drawing.Point(136, 0);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(419, 65);
+            this.label1.Size = new System.Drawing.Size(426, 65);
             this.label1.TabIndex = 3;
-            this.label1.Text = "Subscriber Number 1";
+            this.label1.Text = "Subscriber Number 2";
             // 
             // pictureBox1
             // 
@@ -99,6 +99,7 @@
             this.button2.TabIndex = 7;
             this.button2.Text = "Subscribe";
             this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // button1
             // 
@@ -115,6 +116,7 @@
             this.button1.TabIndex = 8;
             this.button1.Text = "UnSubscribe";
             this.button1.UseVisualStyleBackColor = false;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // textBox1
             // 

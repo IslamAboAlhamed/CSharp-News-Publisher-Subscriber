@@ -36,7 +36,7 @@
             this.label3 = new System.Windows.Forms.Label();
             this.Title = new System.Windows.Forms.TextBox();
             this.label4 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
+            this.describtion = new System.Windows.Forms.TextBox();
             this.label5 = new System.Windows.Forms.Label();
             this.button1 = new System.Windows.Forms.Button();
             this.label6 = new System.Windows.Forms.Label();
@@ -106,6 +106,7 @@
             // Title
             // 
             this.Title.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.Title.Font = new System.Drawing.Font("Microsoft Sans Serif", 12.25F);
             this.Title.Location = new System.Drawing.Point(133, 206);
             this.Title.Multiline = true;
             this.Title.Name = "Title";
@@ -123,14 +124,15 @@
             this.label4.TabIndex = 1;
             this.label4.Text = "Title :";
             // 
-            // textBox1
+            // describtion
             // 
-            this.textBox1.BorderStyle = System.Windows.Forms.BorderStyle.None;
-            this.textBox1.Location = new System.Drawing.Point(133, 283);
-            this.textBox1.Multiline = true;
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(535, 233);
-            this.textBox1.TabIndex = 2;
+            this.describtion.BorderStyle = System.Windows.Forms.BorderStyle.None;
+            this.describtion.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.25F);
+            this.describtion.Location = new System.Drawing.Point(133, 283);
+            this.describtion.Multiline = true;
+            this.describtion.Name = "describtion";
+            this.describtion.Size = new System.Drawing.Size(535, 233);
+            this.describtion.TabIndex = 2;
             // 
             // label5
             // 
@@ -204,7 +206,7 @@
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.button1);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.describtion);
             this.Controls.Add(this.Title);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
@@ -231,7 +233,7 @@
         private System.Windows.Forms.Label label3;
         private System.Windows.Forms.TextBox Title;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox textBox1;
+        private System.Windows.Forms.TextBox describtion;
         private System.Windows.Forms.Label label5;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Label label6;

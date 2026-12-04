@@ -11,3 +11,16 @@ C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.
 C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.pdb
 C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.Event._4__News_Publisher_Subscriber_Example.Subscriber.Subscriber1.resources
 C:\Users\Hp Zbook G3\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.Event._4__News_Publisher_Subscriber_Example.Subscriber.Subscriber2.resources
+C:\Users\New World\source\repos\Projects_Cours_20\bin\Debug\Projects_Cours_20.exe.config
+C:\Users\New World\source\repos\Projects_Cours_20\bin\Debug\Projects_Cours_20.exe
+C:\Users\New World\source\repos\Projects_Cours_20\bin\Debug\Projects_Cours_20.pdb
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20_Form.csproj.AssemblyReference.cache
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.exe.config
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.Event._4__News_Publisher_Subscriber_Example.NewsPublisher.NewsPublisher.resources
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.Event._4__News_Publisher_Subscriber_Example.Subscriber.Subscriber1.resources
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.Event._4__News_Publisher_Subscriber_Example.Subscriber.Subscriber2.resources
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.Properties.Resources.resources
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20_Form.csproj.GenerateResource.cache
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20_Form.csproj.CoreCompileInputs.cache
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.exe
+C:\Users\New World\source\repos\Projects_Cours_20\obj\Debug\Projects_Cours_20.pdb
